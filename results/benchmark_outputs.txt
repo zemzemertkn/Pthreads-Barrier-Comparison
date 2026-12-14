@@ -1,0 +1,799 @@
+
+Busy-Wait | Thread: 1 | Tekrar: 1
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 132.06 ms
+CPU zamani       : 140.6250 ms
+CPU kullanimi    : 13.3107 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 1 | Tekrar: 1
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 157.073 ms
+CPU zamani       : 171.8750 ms
+CPU kullanimi    : 13.6779 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 1 | Tekrar: 2
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 98.365 ms
+CPU zamani       : 93.7500 ms
+CPU kullanimi    : 11.9135 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 1 | Tekrar: 2
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 109.605 ms
+CPU zamani       : 109.3750 ms
+CPU kullanimi    : 12.4738 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 1 | Tekrar: 3
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 93.2896 ms
+CPU zamani       : 93.7500 ms
+CPU kullanimi    : 12.5617 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 1 | Tekrar: 3
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 93.58 ms
+CPU zamani       : 93.7500 ms
+CPU kullanimi    : 12.5227 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 1 | Tekrar: 4
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 97.7035 ms
+CPU zamani       : 93.7500 ms
+CPU kullanimi    : 11.9942 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 1 | Tekrar: 4
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 149.085 ms
+CPU zamani       : 109.3750 ms
+CPU kullanimi    : 9.1705 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 1 | Tekrar: 5
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 98.0522 ms
+CPU zamani       : 93.7500 ms
+CPU kullanimi    : 11.9515 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 1 | Tekrar: 5
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 1
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 98.8521 ms
+CPU zamani       : 93.7500 ms
+CPU kullanimi    : 11.8548 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 2 | Tekrar: 1
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 79.142 ms
+CPU zamani       : 156.2500 ms
+CPU kullanimi    : 24.6787 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 2 | Tekrar: 1
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 79.0949 ms
+CPU zamani       : 156.2500 ms
+CPU kullanimi    : 24.6934 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 2 | Tekrar: 2
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 78.1848 ms
+CPU zamani       : 156.2500 ms
+CPU kullanimi    : 24.9809 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 2 | Tekrar: 2
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 81.0204 ms
+CPU zamani       : 187.5000 ms
+CPU kullanimi    : 28.9279 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 2 | Tekrar: 3
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 81.2495 ms
+CPU zamani       : 156.2500 ms
+CPU kullanimi    : 24.0386 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 2 | Tekrar: 3
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 95.7143 ms
+CPU zamani       : 187.5000 ms
+CPU kullanimi    : 24.4869 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 2 | Tekrar: 4
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 80.1665 ms
+CPU zamani       : 140.6250 ms
+CPU kullanimi    : 21.9270 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 2 | Tekrar: 4
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 80.5226 ms
+CPU zamani       : 156.2500 ms
+CPU kullanimi    : 24.2556 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 2 | Tekrar: 5
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 87.3981 ms
+CPU zamani       : 156.2500 ms
+CPU kullanimi    : 22.3475 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 2 | Tekrar: 5
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 2
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 79.2917 ms
+CPU zamani       : 171.8750 ms
+CPU kullanimi    : 27.0954 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 4 | Tekrar: 1
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 83.3711 ms
+CPU zamani       : 296.8750 ms
+CPU kullanimi    : 44.5111 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 4 | Tekrar: 1
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 88.0146 ms
+CPU zamani       : 296.8750 ms
+CPU kullanimi    : 42.1627 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 4 | Tekrar: 2
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 93.2111 ms
+CPU zamani       : 312.5000 ms
+CPU kullanimi    : 41.9076 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 4 | Tekrar: 2
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 85.1585 ms
+CPU zamani       : 359.3750 ms
+CPU kullanimi    : 52.7509 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 4 | Tekrar: 3
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 88.2896 ms
+CPU zamani       : 375.0000 ms
+CPU kullanimi    : 53.0923 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 4 | Tekrar: 3
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 84.4099 ms
+CPU zamani       : 281.2500 ms
+CPU kullanimi    : 41.6494 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 4 | Tekrar: 4
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 83.0788 ms
+CPU zamani       : 296.8750 ms
+CPU kullanimi    : 44.6677 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 4 | Tekrar: 4
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 88.4616 ms
+CPU zamani       : 359.3750 ms
+CPU kullanimi    : 50.7812 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 4 | Tekrar: 5
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 85.0892 ms
+CPU zamani       : 312.5000 ms
+CPU kullanimi    : 45.9077 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 4 | Tekrar: 5
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 4
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 83.1295 ms
+CPU zamani       : 265.6250 ms
+CPU kullanimi    : 39.9414 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 8 | Tekrar: 1
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 95.4418 ms
+CPU zamani       : 640.6250 ms
+CPU kullanimi    : 83.9026 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 8 | Tekrar: 1
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 90.8852 ms
+CPU zamani       : 625.0000 ms
+CPU kullanimi    : 85.9601 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 8 | Tekrar: 2
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 93.3279 ms
+CPU zamani       : 687.5000 ms
+CPU kullanimi    : 92.0813 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 8 | Tekrar: 2
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 91.5243 ms
+CPU zamani       : 593.7500 ms
+CPU kullanimi    : 81.0919 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 8 | Tekrar: 3
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 92.629 ms
+CPU zamani       : 703.1250 ms
+CPU kullanimi    : 94.8846 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 8 | Tekrar: 3
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 91.5799 ms
+CPU zamani       : 718.7500 ms
+CPU kullanimi    : 98.1042 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 8 | Tekrar: 4
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 93.485 ms
+CPU zamani       : 640.6250 ms
+CPU kullanimi    : 85.6588 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 8 | Tekrar: 4
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 91.5512 ms
+CPU zamani       : 671.8750 ms
+CPU kullanimi    : 91.7349 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 8 | Tekrar: 5
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 95.4508 ms
+CPU zamani       : 671.8750 ms
+CPU kullanimi    : 87.9871 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 8 | Tekrar: 5
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 8
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 92.5385 ms
+CPU zamani       : 515.6250 ms
+CPU kullanimi    : 69.6501 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 16 | Tekrar: 1
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 237.885 ms
+CPU zamani       : 1843.7500 ms
+CPU kullanimi    : 96.8823 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 16 | Tekrar: 1
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 91.121 ms
+CPU zamani       : 625.0000 ms
+CPU kullanimi    : 85.7376 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 16 | Tekrar: 2
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 91.5524 ms
+CPU zamani       : 625.0000 ms
+CPU kullanimi    : 85.3336 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 16 | Tekrar: 2
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 549.416 ms
+CPU zamani       : 4093.7500 ms
+CPU kullanimi    : 93.1387 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 16 | Tekrar: 3
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 238.894 ms
+CPU zamani       : 1703.1250 ms
+CPU kullanimi    : 89.1149 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 16 | Tekrar: 3
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 91.4409 ms
+CPU zamani       : 593.7500 ms
+CPU kullanimi    : 81.1658 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 16 | Tekrar: 4
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 90.9358 ms
+CPU zamani       : 750.0000 ms
+CPU kullanimi    : 103.0947 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 16 | Tekrar: 4
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 314.336 ms
+CPU zamani       : 2281.2500 ms
+CPU kullanimi    : 90.7172 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Busy-Wait | Thread: 16 | Tekrar: 5
+====================================
+BUSY-WAIT + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 247.665 ms
+CPU zamani       : 1875.0000 ms
+CPU kullanimi    : 94.6338 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
+
+
+Condition Variable | Thread: 16 | Tekrar: 5
+====================================
+CONDITION VARIABLE + MUTEX BARRIER
+====================================
+Dizi boyutu      : 100000000
+Thread sayisi    : 16
+Hesaplanan toplam: 338315836746
+Beklenen toplam  : 338315836746
+Calisma suresi   : 92.1299 ms
+CPU zamani       : 687.5000 ms
+CPU kullanimi    : 93.2786 %
+Mantiksal cekirdek: 8
+Dogruluk kontrolu: BASARILI
+====================================
